@@ -4,7 +4,7 @@
 
 **Kalvato is an open-source framework for admin panels and business apps on ASP.NET Core.**
 
-Describe your records in C#, and Kalvato gives you the lists, forms, dashboards and rules around them. It works with EF Core or plain SQL, on PostgreSQL and SQL Server.
+Describe your records in C#, and Kalvato gives you the lists, forms, dashboards and rules around them. It works with EF Core or plain SQL, and with MongoDB.
 
 - **Lists**: search, filter, sort and group records, and show them as a table, cards, a board, a calendar or a tree.
 - **Forms**: more than twenty kinds of fields, with sections, tabs, steps, repeating rows and rules that depend on each other.
@@ -14,6 +14,7 @@ Describe your records in C#, and Kalvato gives you the lists, forms, dashboards 
 - **Import and export**: CSV and Excel, with the same checks as the form.
 - **Sign-in and users**: your own sign-in, or ready pages with two-step sign-in, invitations and roles.
 - **Tenants**: one line keeps companies in a shared database apart.
+- **Databases**: PostgreSQL, SQL Server, MySQL, MariaDB, Oracle, SQLite and MongoDB, and also Supabase, CockroachDB, YugabyteDB and TiDB.
 - **Questions**: people ask in plain language, and the language model of your choice never sees the records.
 - **Agents**: tools for agents over the Model Context Protocol, limited to the rights of a real user.
 - **Languages**: sixteen of them, including right-to-left layouts.
